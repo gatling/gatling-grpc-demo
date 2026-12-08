@@ -41,11 +41,11 @@ jobs:
 
       - name: Build Java Maven
         working-directory: java/maven
-        run: ./mvnw --batch-mode -Dstyle.color=always --no-transfer-progress test-compile
+        run: ./mvnw --batch-mode -Dstyle.color=always --no-transfer-progress spotless:check test-compile
 
       - name: Build Java Gradle
         working-directory: java/gradle
-        run: ./gradlew gatlingClasses
+        run: ./gradlew spotlessCheck gatlingClasses
 
       - name: Build JavaScript
         working-directory: javascript
@@ -68,7 +68,7 @@ jobs:
 
       - name: Build server
         working-directory: server
-        run: ./gradlew classes
+        run: ./gradlew spotlessCheck classes
 
       - name: Build TypeScript
         working-directory: typescript

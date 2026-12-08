@@ -7,9 +7,9 @@ import io.grpc.stub.StreamObserver;
 
 public class EchoServiceImpl extends EchoServiceGrpc.EchoServiceImplBase {
 
-    @Override
-    public void echo(Empty request, StreamObserver<Empty> responseObserver) {
-        responseObserver.onNext(Empty.getDefaultInstance());
-        responseObserver.onCompleted();
-    }
+  @Override
+  public void echo(Empty request, StreamObserver<Empty> responseObserver) {
+    responseObserver.onNext(Empty.getDefaultInstance());
+    responseObserver.onCompleted();
+  }
 }
