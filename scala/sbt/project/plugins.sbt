@@ -1,4 +1,4 @@
-addSbtPlugin("io.gatling"         % "gatling-sbt"           % "4.21.0")
+addSbtPlugin("io.gatling"         % "gatling-sbt"           % "4.22.0")
 addSbtPlugin("com.thesamet"       % "sbt-protoc"            % "1.1.0")
 
 libraryDependencies ++= Seq(
