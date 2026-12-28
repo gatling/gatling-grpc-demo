@@ -23,7 +23,7 @@ repositories {
 }
 
 dependencies {
-  gatlingApi("com.google.protobuf:protobuf-kotlin:4.37.0")
+  gatlingApi("com.google.protobuf:protobuf-kotlin:4.37.1")
   gatlingImplementation("io.gatling:gatling-grpc-java:3.17.0")
 }
 
@@ -50,7 +50,7 @@ sourceSets.getByName("gatling") {
 
 protobuf {
   protoc {
-    artifact = "com.google.protobuf:protoc:4.37.0"
+    artifact = "com.google.protobuf:protoc:4.37.1"
   }
   plugins {
     create("grpc") {
